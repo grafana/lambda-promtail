@@ -5,6 +5,16 @@
   ],
   "packageRules": [
     {
+      "description": "Bump all OpenTelemetry Go modules together; they must stay in lockstep",
+      "matchPackageNames": [
+        "go.opentelemetry.io/otel{/,}**",
+        "go.opentelemetry.io/contrib{/,}**",
+        "go.opentelemetry.io/proto{/,}**"
+      ],
+      "groupName": "opentelemetry-go",
+      "separateMajorMinor": false
+    },
+    {
       "matchUpdateTypes": [
         "minor",
         "patch"
